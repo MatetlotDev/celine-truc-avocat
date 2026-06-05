@@ -20,7 +20,7 @@ export default function About() {
             <div className="absolute -bottom-4 -left-4 h-full w-full rounded-2xl bg-beige/50 lg:-bottom-6 lg:-left-6" />
             <div className="relative overflow-hidden rounded-2xl shadow-xl">
               <img
-                src="https://images.unsplash.com/photo-1598554747439-5dca2067f830?w=800&q=80"
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80"
                 alt="Maître Céline Truc, avocate en droit de la famille"
                 className="aspect-[4/5] w-full object-cover"
                 width={800}
