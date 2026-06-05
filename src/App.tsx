@@ -1,3 +1,4 @@
+import DemoBanner from './components/DemoBanner';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Values from './components/Values';
@@ -13,6 +14,7 @@ import Footer from './components/Footer';
 export default function App() {
   return (
     <>
+      <DemoBanner />
       <Header />
       <main>
         <Hero />

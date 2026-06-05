@@ -27,7 +27,7 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
+      className={`fixed inset-x-0 top-10 z-50 transition-all duration-500 ${
         scrolled
           ? 'bg-cream/95 shadow-sm backdrop-blur-md'
           : 'bg-transparent'

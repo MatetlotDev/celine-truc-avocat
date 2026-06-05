@@ -10,7 +10,7 @@ const badges = [
 
 export default function Hero() {
   return (
-    <section id="accueil" className="relative overflow-hidden pt-20">
+    <section id="accueil" className="relative overflow-hidden pt-32">
       <div className="mx-auto max-w-7xl px-5 pb-16 pt-8 lg:px-8 lg:pb-24 lg:pt-16">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-8">
           <motion.div
